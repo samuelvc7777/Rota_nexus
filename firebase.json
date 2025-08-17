@@ -1,0 +1,35 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "nexus-58e9a",
+          "appId": "1:967545101952:android:7a32df11d24d86a8f39065",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "nexus-58e9a",
+          "configurations": {
+            "android": "1:967545101952:android:7a32df11d24d86a8f39065",
+            "ios": "1:967545101952:ios:a1ff65805537e9d0f39065"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ]
+    }
+  ]
+}

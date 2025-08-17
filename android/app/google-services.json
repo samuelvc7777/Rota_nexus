@@ -1,0 +1,105 @@
+{
+  "project_info": {
+    "project_number": "967545101952",
+    "project_id": "nexus-58e9a",
+    "storage_bucket": "nexus-58e9a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:967545101952:android:706677606104e379f39065",
+        "android_client_info": {
+          "package_name": "com.br.samuel.nexus"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-EO_ANsgHN1rQRZ16cJ-D4saZRfze85A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:967545101952:android:18ddc74969231995f39065",
+        "android_client_info": {
+          "package_name": "com.example.teste_janela_flutuante"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-EO_ANsgHN1rQRZ16cJ-D4saZRfze85A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:967545101952:android:0f2295c4d16ee000f39065",
+        "android_client_info": {
+          "package_name": "com.example.teste_pagamentos_mp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-EO_ANsgHN1rQRZ16cJ-D4saZRfze85A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:967545101952:android:95e8d8aa5011b962f39065",
+        "android_client_info": {
+          "package_name": "com.samuel.nexus_entregador"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-EO_ANsgHN1rQRZ16cJ-D4saZRfze85A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:967545101952:android:7a32df11d24d86a8f39065",
+        "android_client_info": {
+          "package_name": "com.samuel.rota_nexus"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-EO_ANsgHN1rQRZ16cJ-D4saZRfze85A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
